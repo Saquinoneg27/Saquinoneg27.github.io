@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sergio Quiñónez - Physics Engineering Graduate | Data Analyst | Machine Learning">
+    <title>Sergio Quiñónez - Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-text">Loading Portfolio...</div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="nav-menu">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">SERGIO QUIÑÓNEZ</span>
+                <span class="logo-subtitle">Physics Engineer | Data Analyst</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">HOME</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">ABOUT</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">SKILLS</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">PROJECTS</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">EXPERIENCE</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">CONTACT</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="home-container">
+                <div class="home-content">
+                    <div class="glitch-wrapper">
+                        <h1 class="glitch" data-text="PHYSICS ENGINEER">PHYSICS ENGINEER</h1>
+                    </div>
+                    <h2 class="subtitle">Data Analyst | Physics Engineer | Machine Learning Enthusiast</h2>
+                    <p class="intro-text">
+                        Physics Engineering graduate with expertise in mathematical modeling, statistical analysis, and machine learning. 
+                        Passionate about transforming experimental data into interpretable models and contributing to impactful projects. 
+                        Always eager to learn and grow in data science.
+                    </p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                            <span>View Projects</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                            <span>Get In Touch</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="home-visual">
+                    <div class="data-visualization">
+                        <div class="data-point" style="--delay: 0s"></div>
+                        <div class="data-point" style="--delay: 0.2s"></div>
+                        <div class="data-point" style="--delay: 0.4s"></div>
+                        <div class="data-point" style="--delay: 0.6s"></div>
+                        <div class="data-point" style="--delay: 0.8s"></div>
+                        <div class="data-point" style="--delay: 1s"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <div class="scroll-text">Scroll to explore</div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-container">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    <span class="title-text">ABOUT ME</span>
+                </h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-card">
+                            <h3>Background</h3>
+                            <p>
+                                Physics Engineering graduate (Ranked 1st of Class) with a strong foundation in mathematical modeling, 
+                                regression-based machine learning, and Python data pipelines. My physics background provides deep 
+                                understanding of uncertainty analysis, calibration, and quantitative decision-making—skills directly 
+                                applicable to data science.
+                            </p>
+                        </div>
+                        <div class="about-card">
+                            <h3>Physics-Driven Approach</h3>
+                            <p>
+                                My training in applied physics emphasizes rigorous mathematical modeling, statistical validation, 
+                                and uncertainty quantification. I excel at building interpretable models from experimental data, 
+                                with hands-on experience across the full ML lifecycle—from data validation and feature engineering 
+                                to model evaluation and production-ready code.
+                            </p>
+                        </div>
+                        <div class="about-card">
+                            <h3>What I Bring</h3>
+                            <ul class="feature-list">
+                                <li>Strong mathematical and statistical foundations from physics engineering</li>
+                                <li>Expertise in regression models, classification, and feature engineering</li>
+                                <li>Experience with time-series data pipelines and real-time data ingestion</li>
+                                <li>Proficiency in Python (NumPy, Pandas, TensorFlow), MATLAB, and R</li>
+                                <li>Passion for learning and contributing to meaningful projects</li>
+                                <li>Ability to translate complex models into actionable insights</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="1">0</div>
+                            <div class="stat-label">Class Rank</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="4">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Research Positions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-container">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    <span class="title-text">SKILLS & TOOLS</span>
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="category-title">Programming Languages</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-name">Python</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">MATLAB</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">R (Basic)</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="60"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Java (Intermediate)</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="50"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Python Libraries & Data Tools</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-name">NumPy</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Pandas</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">TensorFlow</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">SciPy</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Machine Learning & Statistics</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-name">Regression Models</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Classification & Feature Engineering</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Uncertainty Analysis</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-name">Model Evaluation</div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-level="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">Physics & Data Tools</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Mathematical Modeling</span>
+                            <span class="tag">Calibration Systems</span>
+                            <span class="tag">Signal Processing</span>
+                            <span class="tag">Time-Series Analysis</span>
+                            <span class="tag">Data Validation</span>
+                            <span class="tag">QA Pipelines</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Jupyter Notebooks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-container">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    <span class="title-text">PROJECTS</span>
+                </h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Machine Learning</span>
+                                    <span class="tech-tag">LIBS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">LIBS Regolith Composition Analysis</h3>
+                            <p class="project-description">
+                                Machine learning applied to Laser-Induced Breakdown Spectroscopy (LIBS) data from lunar and Martian regolith simulants. 
+                                Developed quantitative calibration models using chemometric algorithms (PCA, PLS regression) for predicting 
+                                chemical compound concentrations in planetary samples.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Saquinoneg27/libs-regolith-composition" class="project-link" target="_blank">View on GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="section-container">
+                <h2 class="section-title">
+                    <span class="title-number">04</span>
+                    <span class="title-text">EXPERIENCE & EDUCATION</span>
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2025 -- Present</div>
+                            <h3 class="timeline-title">Data Scientist / Research Engineer</h3>
+                            <p class="timeline-company">DAGRD — Disaster Risk Management Department, Medellín</p>
+                            <p class="timeline-description">
+                                Developing statistical and regression-based models for real-time monitoring of geophysical risk signals 
+                                using sensor network data. Designing data quality assurance checks and building Python pipelines for 
+                                ingestion, filtering, and feature extraction from noisy time-series data.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024 -- 2025</div>
+                            <h3 class="timeline-title">Research Assistant — Applied Data & Modeling</h3>
+                            <p class="timeline-company">SOPHIA Research Group, Universidad EAFIT</p>
+                            <p class="timeline-description">
+                                Developed data-driven models for optical measurement systems, including calibration and signal-processing workflows. 
+                                Implemented statistical validation and QA routines to ensure reproducibility and data integrity.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024</div>
+                            <h3 class="timeline-title">Machine Learning Research Intern</h3>
+                            <p class="timeline-company">CEITEC — Brno University of Technology</p>
+                            <p class="timeline-description">
+                                Built machine learning classification and regression pipelines for spectroscopic data, including feature extraction 
+                                and model evaluation. Applied statistical analysis to interpret model outputs and quantify uncertainty.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2021 -- 2025</div>
+                            <h3 class="timeline-title">B.Sc. in Physics Engineering</h3>
+                            <p class="timeline-company">Universidad EAFIT — Ranked 1st of Class</p>
+                            <p class="timeline-description">
+                                Strong foundation in mathematical modeling, regression-based machine learning, and Python data pipelines. 
+                                Focus on uncertainty analysis, calibration, and quantitative decision-making.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-container">
+                <h2 class="section-title">
+                    <span class="title-number">05</span>
+                    <span class="title-text">GET IN TOUCH</span>
+                </h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>
+                            I'm always eager to learn, contribute, and collaborate on interesting data science projects. 
+                            Whether it's discussing machine learning applications, exploring new analytical approaches, 
+                            or contributing to meaningful research—I'm open to opportunities to grow and make an impact.
+                        </p>
+                        <div class="contact-methods">
+                            <a href="mailto:alejokinonex23@gmail.com" class="contact-item">
+                                <span class="contact-icon">✉</span>
+                                <span>alejokinonex23@gmail.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/sergio-alejandro-qui%C3%B1%C3%B3nez-g%C3%B3mez-0bbb351b2/" class="contact-item" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon">💼</span>
+                                <span>LinkedIn - Sergio Alejandro Quiñónez Gómez</span>
+                            </a>
+                            <a href="https://github.com/Saquinoneg27" class="contact-item" target="_blank">
+                                <span class="contact-icon">💻</span>
+                                <span>GitHub - Saquinoneg27</span>
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <span class="btn-glow"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Sergio Quiñónez. Built with passion for data and physics.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
